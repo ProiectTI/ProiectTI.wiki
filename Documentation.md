@@ -1,12 +1,4 @@
-
-           ETAPA  2
-
-
-
-    Am implementat parțial partea de admin, cu un desing minimalist(momentan), împreună cu un login temporar(nefinalizat).
-
-    Ce s-a realizat până acum:
-
+Ce s-a realizat până acum:
 
 Conectarea  la o baza de date(Oracle);
 Posibilitatea de adăugare a unui nou produs și salvarea lui în baza de date, posibilitatea de ștergere a lui;
@@ -17,9 +9,7 @@ Crearea servlet-urilor, a JSP-urilor și a întregii structuri de proiect;
 Crearea a unor servicii web;
 Utilizarea unui server ce foloșește servicii web;
 
-
-    Ce urmează a fi realizat:
-
+Ce urmează a fi realizat:
 
 Finalizarea functionălității de login/logout;
 Partea de update la admin;
